@@ -132,25 +132,6 @@ Code: [`receiver.ino`](firmware/receiver/receiver.ino) · [`transmitter.ino`](fi
 > [!IMPORTANT]
 > `transmitter.ino` was written after the hackathon to match the receiver. It is not the demo sketch and has not been tested on hardware.
 
-## 📘 Report vs. code
-
-The [project report](docs/Project_Report.pdf) describes a design that differs from the receiver code here. To build from this repository, follow this page.
-
-| | Report | This code |
-|---|---|---|
-| Float inputs | 2 | 3 |
-| Status display | OLED and buzzer | Bluetooth and onboard LED |
-| Relay control pin | GPIO 26 | GPIO 23 |
-| Signal timeout | 6 s | 5 s |
-
-## 🚀 Future scope
-
-- [ ] Ultrasonic sensor for continuous water level
-- [ ] Solar-powered tank unit with deep sleep
-- [ ] Dry-run and overcurrent protection
-- [ ] ESP-NOW encryption
-- [ ] Custom PCB
-
 ## 👥 Team
 
 <div align="center">
