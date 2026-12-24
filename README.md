@@ -11,7 +11,7 @@
 
 **An automatic pump controller for overhead tanks, using two ESP32 boards that talk directly to each other.**
 
-[Overview](#-overview) · [How it works](#-how-it-works) · [Safety logic](#%EF%B8%8F-pump-logic) · [Build it](#-build-it) · [Report](docs/Project_Report.pdf) · [Team](#-team)
+[Overview](#-overview) · [Demo](#-demo) · [How it works](#-how-it-works) · [Safety logic](#%EF%B8%8F-pump-logic) · [Build it](#-build-it) · [Report](docs/Project_Report.pdf) · [Team](#-team)
 
 </div>
 
@@ -26,6 +26,16 @@ Water motors are usually switched by hand. Forget once, and the tank overflows, 
 | Boards link over ESP-NOW | The tank reports wirelessly | Signal loss, sensor fault, run limit | Live updates over Bluetooth |
 
 Built at **FUSION 2026**, a 24-hour hardware hackathon at KPR Institute of Engineering and Technology, Coimbatore (4–5 December 2026), under Theme 9: Smart Home and Consumer Electronics.
+
+## 🎬 Demo
+
+<div align="center">
+
+<a href="media/demo.mp4"><img src="media/demo-poster.jpg" alt="Watch the demo video" width="300"></a>
+
+**[▶ Watch the demo](media/demo.mp4)** (38 s, no sound)
+
+</div>
 
 ## 🧭 How it works
 
@@ -120,6 +130,7 @@ A broken float wire reads as "water present", so it cannot by itself make the pu
 smart-water-tank-esp-now/
 ├── 📄 README.md
 ├── 🎨 assets/          diagrams used in this page
+├── 🎬 media/           demo video and thumbnail
 ├── 📘 docs/
 │   └── Project_Report.pdf
 └── 💻 firmware/
